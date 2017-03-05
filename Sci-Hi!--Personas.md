@@ -28,7 +28,7 @@ Sofia gets easily bored, and this is why she loves having animals around.
 
 
 
-Persona 1
+Persona 2
 
 Laura
 
