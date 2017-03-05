@@ -1,6 +1,6 @@
-Persona 1
+# Persona 1
 
-Sofia
+## Sofia
 
 26-years-old
 works as a Creative Hair-Stylist
@@ -31,9 +31,9 @@ Sofia gets easily bored, and this is why she loves having animals around.
 
 
 
-Persona 2
+# Persona 2
 
-Laura
+## Laura
 
 40-years-old
 Works as a Sales and Import Manager
