@@ -8,7 +8,7 @@ Profile creation prototypes
 Content exploration prototypes
 In order to test them out, we have conducted 3 interviews. The participants were asked to perform specific tasks whose descriptions can be found below.
 
-Task 1: Approach a panel, and explore its content
+## Task 1: Approach a panel, and explore its content
 
 For the needs of this evaluation, we have recruited Ubaid, a co-worker of ours, that was willing to perform the test. Unfortunately, due to  time constraints, and difficulties in finding other people, Ubaid does not exactly fall under any of our main personas, but he was more than excited to help us with the experiment.
 
@@ -24,7 +24,7 @@ Lastly, we asked him to announce his actions while performing them, as this was 
 
 Watch the video-session with Ubaid here
 
-Task 2: Download the Sci Hi! app and create a profile
+## Task 2: Download the Sci Hi! app and create a profile
 
 For the Mobile part of our project prototype, we recruited Magdalena who is an Assistant Professor at the University of Amsterdam and Jesús, a personal friend of us. Both were briefed about the overall idea of our Science Museum experience enhancement project and they seemed very enthusiastic about it.
 
