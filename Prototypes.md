@@ -1,11 +1,11 @@
 We have created several prototypes in paper form. They focus on the following 2 features:
+1. Profile creation, on a mobile phone
+2. Content exploration, on an interactive panel
 
-Profile creation, on a mobile phone
-Content exploration, on an interactive panel
 The screens we have drawn can be seen by clicking the following links:
+1. Profile creation prototypes
+2. Content exploration prototypes
 
-Profile creation prototypes
-Content exploration prototypes
 In order to test them out, we have conducted 3 interviews. The participants were asked to perform specific tasks whose descriptions can be found below.
 
 ## Task 1: Approach a panel, and explore its content
@@ -22,7 +22,7 @@ With respect to limitations of the prototypes, we asked him not to click on the 
 
 Lastly, we asked him to announce his actions while performing them, as this was a requirement of the current assignment.
 
-Watch the video-session with Ubaid here
+
 
 ## Task 2: Download the Sci Hi! app and create a profile
 
